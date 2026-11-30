@@ -19,7 +19,6 @@ Hiring FDE worldwide:
 
 - Taiwan: https://job-boards.greenhouse.io/cresta/jobs/5205398008
 
-Also hiring Dev Rel Engineer: https://job-boards.greenhouse.io/cresta/jobs/5376093008
 
 
 
